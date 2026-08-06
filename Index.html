@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Piku ❤️</title>
+
+<style>
+body{
+margin:0;
+background:#0d0d0d;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:420px;
+background:#1b1b1b;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 30px rgba(255,0,128,.35);
+}
+
+h1{
+font-size:34px;
+color:#ff4d94;
+margin-bottom:10px;
+}
+
+p{
+font-size:18px;
+line-height:1.7;
+}
+
+button{
+margin:12px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+.yes{
+background:#ff4d94;
+color:white;
+}
+
+.notyet{
+background:white;
+color:#ff4d94;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#result{
+margin-top:25px;
+font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Hi Piku ❤️</h1>
+
+<p>
+
+There is only one question
+my heart has carried for a long time...
+
+</p>
+
+<h2>💍 Will You Marry Me?</h2>
+
+<button class="yes" onclick="yes()">YES ❤️</button>
+
+<button class="notyet" onclick="wait()">NOT YET 🤍</button>
+
+<div id="result"></div>
+
+</div>
+
+<script>
+
+function yes(){
+
+document.getElementById("result").innerHTML=
+
+"<h2>❤️ Thank You Piku ❤️</h2><p>You just made me the happiest person alive.<br><br>I promise to love and respect you every single day.<br><br>Forever starts today. 💍</p>";
+
+}
+
+function wait(){
+
+document.getElementById("result").innerHTML=
+
+"<h2>🤍 I'll Wait</h2><p>Take all the time you need.<br><br>Your happiness matters the most to me.<br><br>— Manik ❤️</p>";
+
+}
+
+</script>
+
+</body>
+</html>
